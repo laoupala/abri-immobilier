@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biens à acheter — Abri Immobilier Fabrègues</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body class="page-acheter">
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Abri Immobilier — accueil">
+        <img src="../images/logo_abri_immobilier.png" alt="Logo Abri Immobilier" class="nav__logo-image" />
+      </a>
+
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="../index.html" class="nav__link">Accueil</a>
+        <a href="biens-a-acheter.html" class="nav__link nav__link--active">Biens à acheter</a>
+        <a href="notre-agence.html" class="nav__link">Notre agence</a>
+        <a href="le-groupement.html" class="nav__link">Le groupement</a>
+      </nav>
+
+      <a href="#contact" class="nav__cta">Contact</a>
+
+      <button class="nav__burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu overlay -->
+    <div class="nav__mobile" id="navMobile" aria-hidden="true">
+      <button class="nav__mobile-close" id="navMobileClose" aria-label="Fermer le menu">✕</button>
+      <nav class="nav__mobile-links">
+        <a href="../index.html" class="nav__mobile-link">Accueil</a>
+        <a href="biens-a-acheter.html" class="nav__mobile-link">Biens à acheter</a>
+        <a href="notre-agence.html" class="nav__mobile-link">Notre agence</a>
+        <a href="le-groupement.html" class="nav__mobile-link">Le groupement</a>
+        <a href="#contact" class="nav__mobile-link nav__mobile-link--cta">Contact</a>
+      </nav>
+    </div>
+
+  <!-- ═══════════════ EN-TÊTE DE PAGE ═══════════════ -->
+  <section class="page-hero">
+    <div class="page-hero__inner reveal">
+      <h1 class="page-hero__title">Découvrir nos biens à vendre</h1>
+      <p class="page-hero__desc">
+        Parcourez l'ensemble de nos biens disponibles à la vente dans l'Hérault.
+        Chaque annonce est accompagnée d'une description complète, de photos et des informations essentielles pour vous aider à trouver votre futur chez-vous.
+      </p>
+      <p class="page-hero__desc">
+        Vous ne trouvez pas ce que vous cherchez ? Contactez-nous directement — nous avons souvent des biens en portefeuille avant même leur mise en ligne.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════ BIENS + FILTRES ═══════════════ -->
+  <section class="biens biens--full-page" id="biens">
+
+    <!-- Filtres -->
+    <div class="biens__filters biens__filters--page reveal" id="biensFilters">
+      <div class="filter-group">
+        <label for="filterType" class="filter-label">Type de bien</label>
+        <select id="filterType" class="filter-select" aria-label="Filtrer par type de bien">
+          <option value="">Tous les types</option>
+          <option value="maison">Maison</option>
+          <option value="appartement">Appartement</option>
+          <option value="terrain">Terrain</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filterLoc" class="filter-label">Localisation</label>
+        <select id="filterLoc" class="filter-select" aria-label="Filtrer par localisation">
+          <option value="">Toutes les villes</option>
+          <option value="Fabrègues">Fabrègues</option>
+          <option value="Mireval">Mireval</option>
+          <option value="Gigean">Gigean</option>
+          <option value="Cournonterral">Cournonterral</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filterBudget" class="filter-label">Budget</label>
+        <select id="filterBudget" class="filter-select" aria-label="Filtrer par budget">
+          <option value="">Tous les budgets</option>
+          <option value="0-150000">Moins de 150 000 €</option>
+          <option value="150000-300000">150 000 — 300 000 €</option>
+          <option value="300000-500000">300 000 — 500 000 €</option>
+          <option value="500000-99999999">Plus de 500 000 €</option>
+        </select>
+      </div>
+
+      <div class="filter-group filter-group--advanced" id="advancedFilters" hidden>
+        <label for="filterSurfaceMin" class="filter-label">Surface min</label>
+        <input id="filterSurfaceMin" class="filter-input" type="number" min="0" step="1" placeholder="ex: 80" aria-label="Surface minimale en m²" />
+      </div>
+
+      <div class="filter-group filter-group--advanced" id="advancedFiltersPieces" hidden>
+        <label for="filterPiecesMin" class="filter-label">Pièces min</label>
+        <input id="filterPiecesMin" class="filter-input" type="number" min="0" step="1" placeholder="ex: 3" aria-label="Nombre minimal de pièces" />
+      </div>
+
+      <div class="filter-group filter-group--advanced" id="advancedFiltersBedrooms" hidden>
+        <label for="filterChambresMin" class="filter-label">Chambres min</label>
+        <input id="filterChambresMin" class="filter-input" type="number" min="0" step="1" placeholder="ex: 2" aria-label="Nombre minimal de chambres" />
+      </div>
+
+      <div class="filter-actions">
+        <button class="filter-btn filter-btn--more" id="filterMore" type="button"
+          aria-expanded="false"
+          aria-controls="advancedFilters advancedFiltersPieces advancedFiltersBedrooms">
+          Filtre +
+        </button>
+        <button class="filter-btn filter-btn--reset" id="filterReset" type="button">Réinitialiser</button>
+        <button class="filter-btn filter-btn--search" id="filterSearch" type="button">Rechercher</button>
+      </div>
+    </div>
+
+    <!-- Compteur de résultats -->
+    <div class="biens__count reveal" id="biensCount">
+      <!-- injecté par JS -->
+    </div>
+
+    <!-- Grille biens : TOUS les biens -->
+    <div class="biens__grid biens__grid--full" id="biensGrid">
+      <!-- Injecté par JS -->
+    </div>
+
+    <div class="biens__empty" id="biensEmpty" style="display:none;">
+      <p>Aucun bien ne correspond à vos critères.
+        <button class="biens__empty-reset" id="biensEmptyReset">Réinitialiser les filtres</button>
+      </p>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════ POURQUOI ABRI  ═══════════════ -->
+  <section class="why why--compact" id="agence">
+    <div class="why__inner">
+
+      <div class="why__text reveal">
+        <h2 class="why__title">Pourquoi vendre votre bien avec Abri Immobilier ?</h2>
+        <p class="why__desc">
+          Chez Abri Immobilier, chaque bien est une histoire à raconter. Nous mettons toute notre expertise locale et notre réseau au service de votre projet — qu'il s'agisse d'une première acquisition, d'un investissement ou d'une vente. Avec nous, vous n'êtes jamais seul face aux démarches.
+        </p>
+        <p class="why__desc">
+          Notre équipe vous accompagne de A à Z : estimation gratuite, mise en valeur de votre bien, visites qualifiées, négociation et suivi administratif jusqu'à la signature chez le notaire. Transparence et proximité sont au cœur de chacune de nos actions.
+        </p>
+        <a href="#contact" class="why__btn">Faire estimer mon bien</a>
+      </div>
+
+      <div class="why__images reveal">
+        <div class="why__img-main">
+          <img
+            src="../images/appartement_vue.jpeg"
+            alt="Belle vue depuis une fenêtre de logement a vendre"
+          />
+        </div>
+        <div class="why__img-secondary">
+          <img
+            src="../images/cuisine_vente_immobiliere.jpeg"
+            alt="photographie d'une cuisine d'un logement a ventre"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+
+      <!-- Colonne gauche : coordonnées -->
+      <div class="contact__left reveal">
+        <a href="../index.html" class="contact__logo" aria-label="Abri Immobilier">
+          <img src="../images/logo_abri_immobilier.png" alt="Logo Abri Immobilier" class="contact__logo-image" />
+        </a>
+        <p class="contact__desc">
+          Notre équipe est disponible du lundi au samedi, de 9h à 19h, pour répondre à toutes vos questions et vous accompagner dans votre projet immobilier.
+        </p>
+        <ul class="contact__infos">
+          <li class="contact__info-item">
+            <span class="contact__info-icon" aria-hidden="true">📞</span>
+            <a href="tel:0481951417">04 81 95 14 17</a>
+          </li>
+          <li class="contact__info-item">
+            <span class="contact__info-icon" aria-hidden="true">✉️</span>
+            <a href="mailto:fabregues@abriimmobilier.com">fabregues@abriimmobilier.com</a>
+          </li>
+          <li class="contact__info-item">
+            <span class="contact__info-icon" aria-hidden="true">📍</span>
+            <address>12 avenue Jean Jaurès<br />34690 Fabrègues</address>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Colonne droite : formulaire -->
+      <div class="contact__right reveal">
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="contact__form-row contact__form-row--half">
+            <div class="contact__form-group">
+              <label for="cNom">Nom</label>
+              <input type="text" id="cNom" name="nom" placeholder="Dupont" required />
+            </div>
+            <div class="contact__form-group">
+              <label for="cPrenom">Prénom</label>
+              <input type="text" id="cPrenom" name="prenom" placeholder="Marie" required />
+            </div>
+          </div>
+          <div class="contact__form-row contact__form-row--half">
+            <div class="contact__form-group">
+              <label for="cTel">Téléphone</label>
+              <input type="tel" id="cTel" name="tel" placeholder="06 12 34 56 78" />
+            </div>
+            <div class="contact__form-group">
+              <label for="cEmail">Email</label>
+              <input type="email" id="cEmail" name="email" placeholder="marie@exemple.fr" required />
+            </div>
+          </div>
+          <div class="contact__form-row">
+            <div class="contact__form-group">
+              <label for="cDemande">Type de demande</label>
+              <select id="cDemande" name="demande">
+                <option value="">Sélectionnez…</option>
+                <option value="achat">Achat d'un bien</option>
+                <option value="vente">Vente d'un bien</option>
+                <option value="location">Location / Gestion locative</option>
+                <option value="estimation">Estimation gratuite</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+          </div>
+          <div class="contact__form-row">
+            <div class="contact__form-group">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" name="message" rows="4" placeholder="Décrivez votre projet…"></textarea>
+            </div>
+          </div>
+          <div class="contact__form-row">
+            <label class="contact__form-check">
+              <input type="checkbox" name="consent" required />
+              <span>J'accepte les conditions d'utilisation des données</span>
+            </label>
+          </div>
+          <div class="contact__form-row contact__form-row--submit">
+            <button type="submit" class="contact__form-btn">Envoyer</button>
+          </div>
+        </form>
+        <p class="contact__success" id="contactSuccess">✓ Message envoyé ! Nous vous recontacterons très vite.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+
+      <div class="footer__brand">
+        <a href="../index.html" class="footer__logo">
+          <img src="../images/logo_abri_immobilier.png" alt="Logo Abri Immobilier" class="footer__logo-image" />
+        </a>
+        <p class="footer__tagline">L'immobilier avec l'âme d'un voisin.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Pages du site">
+        <h3 class="footer__nav-title">Nos pages</h3>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="biens-a-acheter.html">Acheter un bien</a></li>
+          <li><a href="#">Louer</a></li>
+          <li><a href="notre-agence.html">L'agence</a></li>
+          <li><a href="le-groupement.html">Le groupement</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav" aria-label="Informations légales">
+        <h3 class="footer__nav-title">Infos formations</h3>
+        <ul>
+          <li><a href="#">Nos honoraires</a></li>
+          <li><a href="#">Nos partenaires</a></li>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Conditions général de ventes</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2025 — Abri Immobilier. Tous droits réservés. · Carte professionnelle n° CPI 3401 2018 000 000 001</p>
+    </div>
+  </footer>
+
+  <!-- Modal bien -->
+  <div class="modal" id="bienModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__panel">
+      <button class="modal__close" id="modalClose" aria-label="Fermer">✕</button>
+      <div class="modal__content" id="modalContent">
+        <!-- Injecté par JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

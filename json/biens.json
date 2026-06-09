@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "type": "maison",
+    "statut": "vente",
+    "titre": "Maison de Village avec Terrasse",
+    "localisation": "Fabrègues",
+    "prix": 389000,
+    "surface": 148,
+    "pieces": 5,
+    "chambres": 3,
+    "sallesDeBain": 2,
+    "description": "Belle maison de village entièrement rénovée, alliant charme de l'ancien et confort moderne. Cuisine ouverte sur salon, terrasse ensoleillée, garage. À deux pas du centre-village.",
+    "images": [
+      "images_biens/AB-001/maison_AB-001.jpeg",
+      "images_biens/AB-001/cuisine_AB-001.jpeg",
+      "images_biens/AB-001/salon_AB-001.jpeg"
+    ],
+    "featured": true,
+    "dpe": "C",
+    "ref": "AB-001"
+  },
+  {
+    "id": 2,
+    "type": "appartement",
+    "statut": "vente",
+    "titre": "Appartement T3 Vue Dégagée",
+    "localisation": "Fabrègues",
+    "prix": 187000,
+    "surface": 68,
+    "pieces": 3,
+    "chambres": 2,
+    "sallesDeBain": 1,
+    "description": "Bel appartement T3 au 3ème étage avec ascenseur, vue dégagée sur le village. Séjour lumineux, deux chambres, cuisine équipée, balcon. Parking en sous-sol inclus.",
+    "images": [
+      "images_biens/AB-002/maison_AB-002.jpeg",
+      "images_biens/AB-002/entrer_AB-002.jpeg",
+      "images_biens/AB-002/salon_AB-002.jpeg"
+    ],
+    "featured": true,
+    "dpe": "B",
+    "ref": "AB-002"
+  },
+  {
+    "id": 3,
+    "type": "maison",
+    "statut": "vente",
+    "titre": "Villa Contemporaine avec Piscine",
+    "localisation": "Fabrègues",
+    "prix": 695000,
+    "surface": 210,
+    "pieces": 7,
+    "chambres": 4,
+    "sallesDeBain": 3,
+    "description": "Magnifique villa contemporaine sur terrain de 800m², piscine, double garage, dressing master. Finitions haut de gamme, cuisine Boffi, domotique intégrée. Environnement calme.",
+    "images": [
+      "images_biens/AB-003/exterieur_AB-003.jpeg",
+      "images_biens/AB-003/maison_AB-003.jpeg",
+      "images_biens/AB-003/chambre_AB-003.jpeg"
+    ],
+    "featured": true,
+    "dpe": "A",
+    "ref": "AB-003"
+  },
+  {
+    "id": 4,
+    "type": "appartement",
+    "statut": "vente",
+    "titre": "Studio Rénové Centre Village",
+    "localisation": "Fabrègues",
+    "prix": 97000,
+    "surface": 32,
+    "pieces": 1,
+    "chambres": 0,
+    "sallesDeBain": 1,
+    "description": "Studio entièrement rénové en 2023, idéal investissement locatif ou résidence principale. Cuisine équipée, salle d'eau moderne, lumineux. Loué actuellement 520€/mois.",
+    "images": [
+      "images_biens/AB-004/appartement_AB-004.jpeg",
+      "images_biens/AB-004/salon_AB-004.jpeg",
+      "images_biens/AB-004/cuisine_AB-004.jpeg"
+    ],
+    "featured": true,
+    "dpe": "D",
+    "ref": "AB-004"
+  },
+  {
+    "id": 5,
+    "type": "maison",
+    "statut": "vente",
+    "titre": "Maison de Plain-Pied Jardin",
+    "localisation": "Mireval",
+    "prix": 342000,
+    "surface": 120,
+    "pieces": 5,
+    "chambres": 3,
+    "sallesDeBain": 2,
+    "description": "Maison plain-pied de 120m² sur terrain de 500m², idéale famille. 3 chambres dont une suite parentale, séjour cathédrale, cuisine ouverte. Jardin arboré, garage double.",
+    "images": [
+      "images_biens/AB-005/maison_AB-005.jpeg",
+      "images_biens/AB-005/salon_AB-005.jpeg",
+      "images_biens/AB-005/cuisine_AB-005.jpeg"
+    ],
+    "featured": false,
+    "dpe": "C",
+    "ref": "AB-005"
+  }
+]

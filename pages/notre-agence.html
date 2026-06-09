@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notre Agence — Abri Immobilier Fabrègues</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body class="page-agence">
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Abri Immobilier — accueil">
+        <img src="../images/logo_abri_immobilier.png" alt="Logo Abri Immobilier" class="nav__logo-image" />
+      </a>
+
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="../index.html" class="nav__link">Accueil</a>
+        <a href="biens-a-acheter.html" class="nav__link">Biens à acheter</a>
+        <a href="notre-agence.html" class="nav__link nav__link--active">Notre agence</a>
+        <a href="le-groupement.html" class="nav__link">Le groupement</a>
+      </nav>
+
+      <a href="#contact" class="nav__cta">Contact</a>
+
+      <button class="nav__burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu overlay -->
+    <div class="nav__mobile" id="navMobile" aria-hidden="true">
+      <button class="nav__mobile-close" id="navMobileClose" aria-label="Fermer le menu">✕</button>
+      <nav class="nav__mobile-links">
+        <a href="index.html" class="nav__mobile-link">Accueil</a>
+        <a href="biens-a-acheter.html" class="nav__mobile-link">Biens à acheter</a>
+        <a href="notre-agence.html" class="nav__mobile-link">Notre agence</a>
+        <a href="le-groupement.html" class="nav__mobile-link">Le groupement</a>
+        <a href="#contact" class="nav__mobile-link nav__mobile-link--cta">Contact</a>
+      </nav>
+    </div>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero hero--agence" id="hero">
+    <div class="hero__bg">
+      <img
+        src="../images/agence_devanture.jpeg"
+        alt="Agence immobilière Abri Immobilier à Fabrègues"
+        class="hero__img"
+      />
+      <div class="hero__overlay hero__overlay--agence"></div>
+    </div>
+
+    <div class="hero__content hero__content--agence reveal">
+      <h1 class="hero__title--agence">Agence immobilière<br /><em>à Fabrègues</em></h1>
+      <p class="hero__sub--agence">
+        Implantée au cœur de Fabrègues depuis 2009, notre agence est votre partenaire de confiance pour acheter, vendre ou louer dans l'Hérault. Ici, chaque projet est traité comme le nôtre.
+      </p>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>SCROLL</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ POURQUOI ABRI ═══════════════ -->
+  <section class="why" id="agence">
+    <div class="why__inner">
+
+      <div class="why__text reveal">
+        <p class="why__supra">Notre histoire</p>
+        <h2 class="why__title">Une agence ancrée dans son territoire</h2>
+        <p class="why__desc">
+          Fondée en 2009 à Fabrègues, Abri Immobilier est née d'une conviction simple : l'immobilier se vit mieux avec des professionnels qui connaissent vraiment leur territoire. Depuis plus de 15 ans, nous accompagnons les familles, les investisseurs et les entrepreneurs de l'Hérault dans chacun de leurs projets.
+        </p>
+        <p class="why__desc">
+          Notre équipe de conseillers locaux maîtrise chaque quartier, chaque rue, chaque dynamique de marché. Cette connaissance fine, combinée à un réseau solide, nous permet de vous offrir des estimations précises et un accompagnement sur mesure.
+        </p>
+        <a href="biens-a-acheter.html" class="why__btn">Nos biens a la vente</a>
+      </div>
+
+      <div class="why__images reveal">
+        <div class="why__img-main">
+          <img
+            src="../images/logement_a_vendre_montpellier.jpeg"
+            alt="logement a vendre a Montpellier— Abri Immobilier"
+          />
+        </div>
+        <div class="why__img-secondary">
+          <img
+            src="../images/maison.jpeg"
+            alt="Maison à vendre Fabrègues"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOND JAUNE — GROUPEMENT + LOCATION ═══════════════ -->
+  <div class="agence-yellow-block">
+
+    <!-- Groupement -->
+    <section class="groupement" id="groupement">
+      <div class="groupement__inner">
+
+        <div class="groupement__image reveal">
+          <img
+            src="../images/groupement.jpeg"
+            alt="Vue sur le village de Fabrègues"
+          />
+        </div>
+
+        <div class="groupement__text reveal">
+          <h2 class="groupement__title">Qu'est-ce que<br />le groupement ?</h2>
+          <p class="groupement__desc">
+            Abri Immobilier fait partie d'un réseau d'agences indépendantes de l'Hérault, unies par les mêmes valeurs : transparence, proximité et excellence du service. Ce groupement nous permet de partager nos biens, nos contacts et notre expertise pour aller plus vite et mieux pour vous.
+          </p>
+          <p class="groupement__desc">
+            Résultat concret : votre bien est diffusé simultanément auprès de tous les acheteurs actifs du réseau, dans plusieurs agences partenaires. Plus de visibilité, plus de visites qualifiées, et un délai de vente moyen de seulement 45 jours.
+          </p>
+          <a href="le-groupement.html" class="groupement__btn">En savoir plus</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="location-section" id="location">
+      <div class="location-section__inner">
+
+        <div class="location-section__text reveal">
+          <h2 class="location-section__title">Vous avez<br />un bien à louer ?</h2>
+          <p class="location-section__desc">
+            Propriétaire bailleur, libérez-vous des contraintes du quotidien. Abri Immobilier prend en charge l'intégralité de la gestion locative de votre bien : recherche et sélection rigoureuse des locataires, rédaction du bail, état des lieux d'entrée et de sortie, encaissement des loyers et suivi des travaux.
+          </p>
+          <p class="location-section__desc">
+            Avec nous, vous percevez vos revenus locatifs sereinement, sans mauvaise surprise. Nos honoraires de gestion sont parmi les plus compétitifs de l'Hérault, et notre engagement est total : votre bien est géré comme si c'était le nôtre.
+          </p>
+          <a href="#contact" class="location-section__btn">En savoir plus</a>
+        </div>
+
+        <div class="location-section__image reveal">
+          <img
+            src="../images/appartement_vue.jpeg"
+            alt="Immeuble à Fabrègues — gestion locative"
+          />
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ═══════════════ POURQUOI ABRI ═══════════════ -->
+  <section class="why why--reversed">
+    <div class="why__inner why__inner--reversed">
+
+      <div class="why__images reveal">
+        <div class="why__img-main why__img-main--left">
+          <img
+            src="../images/interieur-appartement.jpeg"
+            alt="Appartement lumineux — Abri Immobilier"
+          />
+        </div>
+        <div class="why__img-secondary why__img-secondary--right">
+          <img
+            src="../images/cuisine_vente_immobiliere.jpeg"
+            alt="Maison avec jardin — Abri Immobilier"
+          />
+        </div>
+      </div>
+
+      <div class="why__text reveal">
+        <p class="why__supra">Vendre avec nous</p>
+        <h2 class="why__title">Pourquoi nous confier votre vente ?</h2>
+        <p class="why__desc">
+          Vendre un bien immobilier ne s'improvise pas. Chez Abri Immobilier, nous commençons par une estimation gratuite et sans engagement, réalisée par l'un de nos conseillers directement sur place. Pas d'algorithme, pas d'estimation en ligne approximative — une analyse humaine, précise et honnête.
+        </p>
+        <p class="why__desc">
+          Nous prenons ensuite en charge la mise en valeur de votre bien (photos professionnelles, description soignée), sa diffusion sur les meilleures plateformes immobilières et dans notre réseau, la gestion des visites, et la négociation jusqu'à la signature authentique chez le notaire.
+        </p>
+        <a href="#contact" class="why__btn">Faire estimer mon bien</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+
+      <div class="contact__left reveal">
+        <a href="../index.html" class="contact__logo" aria-label="Abri Immobilier">
+          <img src="../images/logo_abri_immobilier.png" alt="Logo Abri Immobilier" class="contact__logo-image" />
+        </a>
+        <p class="contact__desc">
+          Notre équipe est disponible du lundi au samedi, de 9h à 19h, pour répondre à toutes vos questions et vous accompagner dans votre projet immobilier.
+        </p>
+        <ul class="contact__infos">
+          <li class="contact__info-item">
+            <span class="contact__info-icon" aria-hidden="true">📞</span>
+            <a href="tel:0481951417">04 81 95 14 17</a>
+          </li>
+          <li class="contact__info-item">
+            <span class="contact__info-icon" aria-hidden="true">✉️</span>
+            <a href="mailto:fabregues@abriimmobilier.com">fabregues@abriimmobilier.com</a>
+          </li>
+          <li class="contact__info-item">
+            <span class="contact__info-icon" aria-hidden="true">📍</span>
+            <address>12 avenue Jean Jaurès<br />34690 Fabrègues</address>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact__right reveal">
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="contact__form-row contact__form-row--half">
+            <div class="contact__form-group">
+              <label for="cNom">Nom</label>
+              <input type="text" id="cNom" name="nom" placeholder="Dupont" required />
+            </div>
+            <div class="contact__form-group">
+              <label for="cPrenom">Prénom</label>
+              <input type="text" id="cPrenom" name="prenom" placeholder="Marie" required />
+            </div>
+          </div>
+          <div class="contact__form-row contact__form-row--half">
+            <div class="contact__form-group">
+              <label for="cTel">Téléphone</label>
+              <input type="tel" id="cTel" name="tel" placeholder="06 12 34 56 78" />
+            </div>
+            <div class="contact__form-group">
+              <label for="cEmail">Email</label>
+              <input type="email" id="cEmail" name="email" placeholder="marie@exemple.fr" required />
+            </div>
+          </div>
+          <div class="contact__form-row">
+            <div class="contact__form-group">
+              <label for="cDemande">Type de demande</label>
+              <select id="cDemande" name="demande">
+                <option value="">Sélectionnez…</option>
+                <option value="achat">Achat d'un bien</option>
+                <option value="vente">Vente d'un bien</option>
+                <option value="location">Location / Gestion locative</option>
+                <option value="estimation">Estimation gratuite</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+          </div>
+          <div class="contact__form-row">
+            <div class="contact__form-group">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" name="message" rows="4" placeholder="Décrivez votre projet…"></textarea>
+            </div>
+          </div>
+          <div class="contact__form-row">
+            <label class="contact__form-check">
+              <input type="checkbox" name="consent" required />
+              <span>J'accepte les conditions d'utilisation des données</span>
+            </label>
+          </div>
+          <div class="contact__form-row contact__form-row--submit">
+            <button type="submit" class="contact__form-btn">Envoyer</button>
+          </div>
+        </form>
+        <p class="contact__success" id="contactSuccess">✓ Message envoyé ! Nous vous recontacterons très vite.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+
+      <div class="footer__brand">
+        <a href="../index.html" class="footer__logo">
+          <img src="../images/logo_abri_immobilier.png" alt="Logo Abri Immobilier" class="footer__logo-image" />
+        </a>
+        <p class="footer__tagline">L'immobilier avec l'âme d'un voisin.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Pages du site">
+        <h3 class="footer__nav-title">Nos pages</h3>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="biens-a-acheter.html">Acheter un bien</a></li>
+          <li><a href="#">Louer</a></li>
+          <li><a href="notre-agence.html">L'agence</a></li>
+          <li><a href="le-groupement.html">Le groupement</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav" aria-label="Informations légales">
+        <h3 class="footer__nav-title">Informations</h3>
+        <ul>
+          <li><a href="#">Nos honoraires</a></li>
+          <li><a href="#">Nos partenaires</a></li>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Conditions générales de ventes</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2025 — Abri Immobilier. Tous droits réservés. · Carte professionnelle n° CPI 3401 2018 000 000 001</p>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
